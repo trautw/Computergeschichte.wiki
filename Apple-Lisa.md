@@ -1,0 +1,1 @@
+Auf der Apple Lisa habe ich meine Diplomarbeit mit Ragtime geschrieben
