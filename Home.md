@@ -5,5 +5,5 @@
 # Computermuseen in Norddeutschland
 * Desy
 * Informatik Fakultät Hamburg
-* Christoph Trautwein
+* (Christoph Trautwein)
 
